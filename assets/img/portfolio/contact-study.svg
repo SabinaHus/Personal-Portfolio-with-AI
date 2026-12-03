@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-labelledby="title description">
+  <title id="title">A quiet study desk</title>
+  <desc id="description">An illustration of an open notebook and pen beside coffee, with a small leafy branch.</desc>
+  <rect width="900" height="700" fill="#eee4d2"/>
+  <path d="M0 520c170-55 330-42 470 4s288 54 430 4v172H0z" fill="#dfcfb7"/>
+  <ellipse cx="451" cy="556" rx="310" ry="48" fill="#b9a58b" opacity=".3"/>
+  <g transform="rotate(-7 432 386)">
+    <rect x="194" y="220" width="486" height="294" rx="18" fill="#7e2638"/>
+    <rect x="210" y="205" width="225" height="292" rx="12" fill="#fffaf0"/>
+    <rect x="439" y="205" width="225" height="292" rx="12" fill="#f8f2e4"/>
+    <path d="M437 211v278" stroke="#d8cbb7" stroke-width="4"/>
+    <g fill="none" stroke="#cdbda7" stroke-linecap="round" stroke-width="4">
+      <path d="M244 258h145M244 286h152M244 314h132M244 342h148M244 370h112M244 398h147"/>
+      <path d="M475 258h145M475 286h125M475 314h144M475 342h118M475 370h139M475 398h108"/>
+    </g>
+    <path d="M520 453c34-32 64-31 94-2" fill="none" stroke="#b28a82" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(646 341)">
+    <ellipse cx="67" cy="141" rx="78" ry="17" fill="#98735f" opacity=".28"/>
+    <path d="M20 53h96l-10 83H30z" fill="#7e2638"/>
+    <path d="M116 69h18a23 23 0 0 1 0 46h-23" fill="none" stroke="#7e2638" stroke-width="10"/>
+    <ellipse cx="68" cy="53" rx="48" ry="12" fill="#b28a82"/>
+    <ellipse cx="68" cy="54" rx="37" ry="7" fill="#4a3430"/>
+    <path d="M51 34c-14-19 14-20 1-39M79 34c-14-19 14-20 1-39" fill="none" stroke="#fffaf0" stroke-linecap="round" stroke-width="4" opacity=".8"/>
+  </g>
+  <g fill="none" stroke="#68745e" stroke-linecap="round" stroke-width="8">
+    <path d="M162 374c-12-79-3-137 35-196M175 284c-34-12-52-31-59-58M183 251c31-5 52-20 68-47M170 333c-32-3-56-17-75-42"/>
+  </g>
+  <g fill="#88947b">
+    <ellipse cx="119" cy="221" rx="27" ry="12" transform="rotate(32 119 221)"/>
+    <ellipse cx="252" cy="203" rx="28" ry="12" transform="rotate(-43 252 203)"/>
+    <ellipse cx="95" cy="289" rx="28" ry="12" transform="rotate(37 95 289)"/>
+    <ellipse cx="197" cy="191" rx="27" ry="12" transform="rotate(-61 197 191)"/>
+  </g>
+  <circle cx="741" cy="201" r="44" fill="#d9b78e" opacity=".55"/>
+  <path d="M702 201h78M741 162v78" stroke="#fffaf0" stroke-width="3" opacity=".7"/>
+</svg>
